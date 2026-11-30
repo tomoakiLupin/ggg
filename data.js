@@ -301,7 +301,7 @@ function loadpage(pageurl)
     const cardBody = document.querySelector('.card-body');
         cardBody.innerHTML = '';
 
-        $('.card-body').load(pageurl + '.html .card-body', function (response, status, xhr)
+        $('.card-body').load(pageurl + '.html?v=20261130-d-start-1 .card-body', function (response, status, xhr)
         {
             if (status === "error")
             {
