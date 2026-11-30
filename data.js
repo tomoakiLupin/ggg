@@ -10,7 +10,7 @@ function defaultdata()
         stamina: 100, // 饱腹度值 (百分比)
         mental: 100,  // 精神力 (百分比)
         water: 100,//水分
-        guideLevel: 4,
+        guideLevel: 0,
         exp: 0,     // exp值
         score: 500000,
         killer: -1,//导致游戏结束的哨兵
